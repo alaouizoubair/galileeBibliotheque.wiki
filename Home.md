@@ -1,0 +1,2 @@
+La projet galileeBiblotheque consiste à mettre en place une application web qui permettra d'effectuer les taches basique de la gestion d'une bibliothèque. Celle contiendra 3 objet (Adhérent-Emprunt-Livre). 
+D'une autre part, la gestion du projet se fait avec Maven. Spring et Hibernate prennent en charge la sauvegarde des données sur une base de donnée Mysql. 
